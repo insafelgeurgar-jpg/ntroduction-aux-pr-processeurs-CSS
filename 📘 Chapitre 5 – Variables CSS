@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Variables CSS</title>
+    
+  </head>
+  <body>
+    <div class="container">
+      <h1>Bienvenue</h1>
+      <button>Cliquer ici</button>
+    </div>
+  </body>
+</html>
+<style>
+
+button {
+  background-color: couleur-principale;
+  border: none;
+  padding: 10px 20px;
+  color: white;
+  border-radius: rayon-bordure;
+  transition: background-color 0.3s ease;
+}
+  &:hover {
+    background-color: darken(couleur-principale, 10%);
+  }
+
+
+</style>
